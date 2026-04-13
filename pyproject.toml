@@ -8,7 +8,7 @@ license = { text = "MIT" }
 
 dependencies = [
     "jsonschema>=4.20.0",
-    "requests>=2.31.0",
+    "requests>=2.33.1",
 ]
 
 [build-system]
